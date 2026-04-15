@@ -1,0 +1,340 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #111827;
+  line-height: 1.5;
+}
+
+/* navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  z-index: 1;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* navlinks*/
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  background: #fce7f3;
+  color: #ec4899;
+}
+
+/* hamburger menu */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger .line {
+  width: 25px;
+  height: 3px;
+  background: #111827;
+  margin: 4px;
+  transition: 0.3s;
+}
+
+/* ANIMATION */
+
+.hamburger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* dashboard layout */
+.dashboard-container {
+  margin-top: 60px;
+  padding: 30px;
+  min-height: calc(100vh - 60px);
+}
+
+/* header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  font-size: 22px;
+}
+
+.header button {
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.header button:hover {
+  background: #db2777;
+}
+
+/* form card */
+.form-wrapper {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+
+  margin-bottom: 25px;
+}
+
+.form-title {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* form grid */
+.form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* input */
+.input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+
+  border: 1px solid #d1d5db;
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px #fbcfe8;
+}
+
+/* button */
+.btn-submit {
+  margin-top: 15px;
+  padding: 10px 16px;
+
+  background: #ec4899;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: #db2777;
+}
+
+.btn-cancel {
+  background: #e5e7eb;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* task list */
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task {
+  background: #ffffff;
+  padding: 16px;
+
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.2s;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+.task.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.task-title {
+  font-weight: 500;
+}
+
+.task-desc {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.task-meta {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* action buttton */
+.task-actions button {
+  margin-left: 8px;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-edit {
+  background: #f3f4f6;
+}
+
+.task-delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* check button */
+.task-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid #ec4899;
+  background: transparent;
+  cursor: pointer;
+}
+
+.task-btn.checked {
+  background: #ec4899;
+}
+
+/* empty states */
+.empty {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.empty h3 {
+  font-size: 18px;
+}
+
+.empty p {
+  color: #6b7280;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: -100%;
+
+    width: 220px;
+    height: calc(100vh - 60px);
+
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 20px;
+    background: #ffffff;
+
+    border-left: 1px solid #e5e7eb;
+    transition: 0.3s ease;
+  }
+
+  .nav-links.open {
+    right: 0;
+  }
+
+  .dashboard-container {
+    padding: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .task {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .task-actions {
+    align-self: flex-end;
+  }
+}

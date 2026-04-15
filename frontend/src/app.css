@@ -1,0 +1,171 @@
+/* =========================
+   AUTH PAGE BACKGROUND
+========================= */
+.stats-board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-card h4 {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.stat-card p {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: #f7f8fa;
+  padding: 20px;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.auth-container h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.auth-container form {
+  width: 100%;
+  max-width: 360px;
+
+  background: #ffffff;
+  padding: 25px;
+
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.auth-container input {
+  width: 100%;
+  padding: 11px 12px;
+
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+
+  outline: none;
+  font-size: 14px;
+
+  transition: 0.2s;
+}
+
+.auth-container input:focus {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.15);
+}
+
+/* =========================
+   PASSWORD FIELD
+========================= */
+
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 60px; /* space for toggle */
+}
+
+.password-field span {
+  position: absolute;
+  right: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #ec4899;
+  user-select: none;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.auth-container button {
+  margin-top: 5px;
+  padding: 11px;
+
+  background: #ec4899;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.auth-container button:hover {
+  opacity: 0.9;
+}
+
+/* =========================
+   FOOTER TEXT
+========================= */
+
+.auth-container p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* clickable link style */
+.auth-container span {
+  color: #ec4899;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.auth-container span:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+  .auth-container form {
+    padding: 20px;
+  }
+}
